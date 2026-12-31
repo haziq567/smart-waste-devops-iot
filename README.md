@@ -1,4 +1,4 @@
-# Smart Waste Management — DevOps IoT MVP
+# Smart Waste Management — DevOps IoT 
 
 A DevOps-based Smart Waste Management IoT application that monitors simulated waste bin fill levels in real time using MQTT, stores readings in SQLite, displays status on a Flask web dashboard with a **Full Bin Alert**, and automates testing and Docker builds via GitHub Actions.
 
